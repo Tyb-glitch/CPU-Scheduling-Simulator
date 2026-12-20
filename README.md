@@ -76,7 +76,13 @@ The simulator identifies the algorithm with the lowest average waiting time for 
 
 ## Video Demonstration
 
-Project demonstration video will be added here.
+## Video Demonstration
+
+The following video demonstrates the project architecture, CPU scheduling algorithms, live execution, Gantt charts and performance comparison.
+
+[Download and Watch Project Demonstration (MP4)](https://github.com/Tyb-glitch/CPU-Scheduling-Simulator/releases/download/v1.0.0/CSE323_Project_Recording.mp4)
+
+The original high-quality video is available through GitHub Releases.
 
 ## Learning Outcomes
 
